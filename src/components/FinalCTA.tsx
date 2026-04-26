@@ -31,7 +31,7 @@ export function FinalCTA() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.1 }}
-          className="font-display text-5xl sm:text-7xl md:text-8xl lg:text-9xl mt-6 leading-[0.9] tracking-tighter"
+          className="font-display text-4xl sm:text-5xl md:text-8xl lg:text-9xl mt-6 leading-[0.9] tracking-tighter hyphens-auto"
         >
           Llámanos. <br />
           <span className="text-cyan italic font-light">

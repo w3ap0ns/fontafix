@@ -52,7 +52,7 @@ export function Hero() {
 
       {/* Header logo */}
       <div className="relative z-10 max-w-7xl mx-auto px-5 md:px-8 pt-6 md:pt-8 flex items-center justify-between">
-        <img src={logo.src} alt="Fontafix" className="h-7 md:h-9 w-auto max-w-[200px] object-contain invert brightness-0" style={{ filter: "invert(1) brightness(2)" }} />
+        <img src={logo.src} alt="Fontafix" className="h-7 md:h-9 w-auto max-w-[200px] object-contain" />
         <a
           href="tel:+34900000000"
           className="hidden md:inline-flex items-center gap-2 text-sm text-white/80 hover:text-white transition"

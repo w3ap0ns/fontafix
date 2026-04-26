@@ -30,7 +30,7 @@ export default function RootLayout({
       lang="es"
       className={`${inter.variable} ${archivoBlack.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col relative">{children}</body>
     </html>
   );
 }

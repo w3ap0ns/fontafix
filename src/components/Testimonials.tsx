@@ -63,7 +63,7 @@ export function Testimonials() {
               className="grid md:grid-cols-12 gap-8 md:gap-12 items-center"
             >
               <div className="md:col-span-4 flex md:block items-center gap-5">
-                <div className="relative w-24 h-24 md:w-full md:aspect-[2.5/1] rounded-2xl md:rounded-3xl overflow-hidden ring-4 ring-cyan/30 shrink-0">
+                <div className="relative w-24 h-24 md:w-32 md:h-32 aspect-square rounded-2xl md:rounded-3xl overflow-hidden ring-4 ring-cyan/30 shrink-0">
                   <img src={r.photo.src} alt={r.name} loading="lazy" width={512} height={512} className="w-full h-full object-cover" />
                 </div>
                 <div className="md:mt-6">

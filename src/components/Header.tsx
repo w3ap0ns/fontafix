@@ -28,7 +28,7 @@ export function Header() {
               <img src={logo.src} alt="Fontafix" className="h-6 md:h-7 w-auto max-w-[200px] object-contain" />
             </a>
             <a
-              href="tel:+34900000000"
+              href="tel:+34685532365"
               className="inline-flex items-center gap-2 bg-gradient-cyan text-navy-deep font-semibold px-4 py-2.5 rounded-full text-sm shadow-cyan hover:scale-105 active:scale-95 transition-transform"
             >
               <Phone className="w-4 h-4" strokeWidth={2.5} />

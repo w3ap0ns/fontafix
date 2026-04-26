@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 export function WhatsAppFAB() {
   return (
     <motion.a
-      href="https://wa.me/34900000000"
+      href="https://wa.me/34685532365"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Contactar por WhatsApp"

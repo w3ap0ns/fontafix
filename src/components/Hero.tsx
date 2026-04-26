@@ -51,13 +51,12 @@ export function Hero() {
       />
 
       {/* Header logo */}
-      <div className="relative z-10 max-w-7xl mx-auto px-5 md:px-8 pt-6 md:pt-8 flex items-center justify-between">
-        <img src={logo.src} alt="Fontafix" className="h-7 md:h-9 w-auto max-w-[200px] object-contain" />
+      <div className="relative z-10 max-w-7xl mx-auto px-5 md:px-8 pt-6 md:pt-8 flex items-center justify-end">
         <a
-          href="tel:+34900000000"
+          href="tel:+34685532365"
           className="hidden md:inline-flex items-center gap-2 text-sm text-white/80 hover:text-white transition"
         >
-          <Phone className="w-4 h-4" /> +34 900 000 000
+          <Phone className="w-4 h-4" /> +34 685 53 23 65
         </a>
       </div>
 
@@ -112,7 +111,7 @@ export function Hero() {
             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" strokeWidth={2.5} />
           </a>
           <a
-            href="tel:+34900000000"
+            href="tel:+34685532365"
             className="inline-flex items-center justify-center gap-2 bg-white/10 backdrop-blur-md border border-white/30 text-white font-semibold px-8 py-4 rounded-full text-base hover:bg-white/20 active:scale-95 transition-all"
           >
             <Phone className="w-5 h-5" />

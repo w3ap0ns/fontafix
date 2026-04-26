@@ -57,18 +57,18 @@ export function FinalCTA() {
           className="mt-12 flex flex-col sm:flex-row gap-4 justify-center items-center"
         >
           <a
-            href="tel:+34900000000"
+            href="tel:+34685532365"
             className="group inline-flex items-center justify-center gap-3 bg-gradient-cyan text-navy-deep font-bold px-10 py-5 rounded-full text-lg shadow-cyan hover:scale-[1.04] active:scale-95 transition-all"
           >
             <Phone className="w-5 h-5" strokeWidth={2.5} />
-            900 000 000
+            685 53 23 65
             <ArrowUpRight className="w-5 h-5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
           </a>
           <a
-            href="mailto:hola@fontafix.es"
-            className="inline-flex items-center justify-center gap-2 text-white/80 hover:text-cyan font-medium px-6 py-4 transition"
+            href="mailto:info@fontafix.com"
+            className="inline-flex items-center justify-center gap-2 bg-white/10 backdrop-blur-md border border-white/30 text-white font-semibold px-8 py-4 rounded-full text-base hover:bg-white/20 active:scale-95 transition-all"
           >
-            o escríbenos a hola@fontafix.es
+            info@fontafix.com
           </a>
         </motion.div>
       </div>
